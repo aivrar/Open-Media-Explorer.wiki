@@ -1,0 +1,1 @@
+﻿[Repository](https://github.com/aivrar/Open-Media-Explorer) · [Latest release](https://github.com/aivrar/Open-Media-Explorer/releases/latest) · World Media Windows 0.1.2
