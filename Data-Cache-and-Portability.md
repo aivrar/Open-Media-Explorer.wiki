@@ -1,4 +1,4 @@
-﻿# Data, cache, and portability
+# Data, cache, and portability
 
 ## Runtime layout
 
@@ -73,7 +73,7 @@ discard unseen collected items.
 
 ## Clearing cache safely
 
-Settings â†’ Storage â†’ **Clear local cache** removes local favorites, preferences,
+Settings → Storage → **Clear local cache** removes local favorites, preferences,
 EQ, volume, and job history as well as catalog/artwork cache records. It keeps:
 
 - files already in `downloads`;

@@ -1,4 +1,4 @@
-﻿# Using the application
+# Using the application
 
 ## Window layout
 
@@ -26,9 +26,9 @@ The search box accepts ordinary words such as `news`, `BBC`, or `Prelinger`.
 Search fan-outs run against every enabled source and stream partial results into
 the grid as providers answer. The additional filters are:
 
-- **Country** â€” ISO-style country code, for example `US` or `GB`.
-- **Lang** â€” language token, for example `en`.
-- **Year â‰¥** and **Year â‰¤** â€” inclusive numeric year bounds.
+- **Country** — ISO-style country code, for example `US` or `GB`.
+- **Lang** — language token, for example `en`.
+- **Year ≥** and **Year ≤** — inclusive numeric year bounds.
 
 Changing the search starts a new page-0 search generation. An old generation is
 cancelled so late responses cannot overwrite the new query. Search results are
@@ -37,8 +37,8 @@ continuous browse chain.
 
 ### Sidebar sections
 
-- **Browse â†’ All Sources** shows the enabled-source pool.
-- **Browse â†’ Favorites** switches to the separately persisted favorite pool.
+- **Browse → All Sources** shows the enabled-source pool.
+- **Browse → Favorites** switches to the separately persisted favorite pool.
   Search/source filters do not hide favorites accidentally.
 - **By Type** selects Radio, TV, Video, or Audio.
 - **By Archive** selects one of the eleven source adapters.
@@ -103,7 +103,7 @@ resolved again on a later launch.
 ## Grid
 
 Grid is a live guide. Choose **Live TV** or **Radio**, then optionally filter by
-category, country, source, and the text **Filterâ€¦** box. The built-in category
+category, country, source, and the text **Filter…** box. The built-in category
 list includes News, Music, Sports, Movies, Documentary, Kids, Entertainment,
 and Education.
 
@@ -150,13 +150,13 @@ About are descriptive; live counts belong to Library.
 
 ## Settings
 
-Open Settings with the gear. Changes that say â€œimmediatelyâ€ apply without a
+Open Settings with the gear. Changes that say “immediately” apply without a
 restart; the local server port is explicitly marked **for next launch**.
 
 ### Appearance
 
-- **Theme:** System, Dark Â· Teal, Light, Midnight Â· Blue, Forest Â· Green,
-  Ember Â· Orange, or Amethyst Â· Violet.
+- **Theme:** System, Dark · Teal, Light, Midnight · Blue, Forest · Green,
+  Ember · Orange, or Amethyst · Violet.
 - **Default mode on launch:** Library, Tuner, Grid, or Discovery (About is
   accepted by the state normalizer but is not offered as a default selector).
 
@@ -207,7 +207,7 @@ FFmpeg tools. Back up the data directory before using it.
 ## Sleep timer
 
 The Sleep selector offers Off, 1 minute, 15 minutes, 30 minutes, 1 hour,
-2 hours, and Custom (0.1â€“720 minutes). Ten seconds before expiry it fades both
+2 hours, and Custom (0.1–720 minutes). Ten seconds before expiry it fades both
 audio and video volume, pauses playback, restores the pre-fade volume, and
 cancels itself.
 

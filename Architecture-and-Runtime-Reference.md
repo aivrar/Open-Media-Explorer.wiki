@@ -4,20 +4,20 @@
 
 ```text
 Windows EXE
-  â””â”€ bundled Python launcher (worldmedia_native.py)
-      â”œâ”€ 127.0.0.1 HTTP server (worldmedia_server.py)
-      â”‚   â”œâ”€ static Vite frontend
-      â”‚   â”œâ”€ authenticated catalog/control API
-      â”‚   â”œâ”€ HTTPS/DNS-pinned catalog boundary
-      â”‚   â”œâ”€ opaque artwork relay
-      â”‚   â””â”€ opaque media/HLS/DASH relay
-      â””â”€ WebView2 desktop window
-          â”œâ”€ Library / Tuner / Grid / Discovery / About
-          â”œâ”€ catalog scheduler and adapters
-          â”œâ”€ global player + HLS/DASH engines
-          â”œâ”€ artwork queue
-          â”œâ”€ EQ audio graph
-          â””â”€ capture/download clients
+  └─ bundled Python launcher (worldmedia_native.py)
+      ├─ 127.0.0.1 HTTP server (worldmedia_server.py)
+      │   ├─ static Vite frontend
+      │   ├─ authenticated catalog/control API
+      │   ├─ HTTPS/DNS-pinned catalog boundary
+      │   ├─ opaque artwork relay
+      │   └─ opaque media/HLS/DASH relay
+      └─ WebView2 desktop window
+          ├─ Library / Tuner / Grid / Discovery / About
+          ├─ catalog scheduler and adapters
+          ├─ global player + HLS/DASH engines
+          ├─ artwork queue
+          ├─ EQ audio graph
+          └─ capture/download clients
 ```
 
 The app is not a cloud service. The Python process is local and the browser
@@ -76,8 +76,8 @@ The frontend registers an opaque media ID; it never submits an upstream URL to a
 control route. `worldmedia_jobs.py` tracks the monotonic state machine:
 
 ```text
-queued â†’ preparing â†’ running â†’ stopping â†’ finalizing â†’ completed
-   â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â†’ cancelled/failed
+queued → preparing → running → stopping → finalizing → completed
+   └──────────────→ cancelled/failed
 ```
 
 Downloads and recordings run in separate workers with validated roots and

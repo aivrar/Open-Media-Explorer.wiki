@@ -1,4 +1,4 @@
-﻿**World Media Windows**
+**Open Media Explorer**
 
 - [Home](Home)
 - [Installation and portable data](Installation-and-Portable-Data)

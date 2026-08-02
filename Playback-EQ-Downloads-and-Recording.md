@@ -1,4 +1,4 @@
-﻿# Playback, EQ, downloads, and recording
+# Playback, EQ, downloads, and recording
 
 ## Playback lifecycle
 
@@ -57,8 +57,8 @@ This prevents a fast catalog fan-out from competing with a live stream.
 
 ## Equalizer
 
-Open EQ from the player bar. The overlay states â€œChanges apply immediately and
-save automaticallyâ€; there is no Apply button.
+Open EQ from the player bar. The overlay states “Changes apply immediately and
+save automatically”; there is no Apply button.
 
 ### Scopes
 
@@ -70,7 +70,7 @@ save automaticallyâ€; there is no Apply button.
   item to the global curve.
 
 The curve contains preamp plus ten bands: 31, 62, 125, 250, 500, 1k, 2k, 4k,
-8k, and 16k Hz. Band gains are clamped to Â±12 dB; preamp is clamped to âˆ’12 to
+8k, and 16k Hz. Band gains are clamped to ±12 dB; preamp is clamped to −12 to
 +6 dB. **Bypass** leaves the curve stored but removes it from audible output.
 
 ### Presets
@@ -148,7 +148,7 @@ start produces an un-EQ'd recording.
 
 ### Turning Recorder off
 
-Settings â†’ Capture & storage â†’ **Recorder** off prevents new recordings. If a
+Settings → Capture & storage → **Recorder** off prevents new recordings. If a
 recording is running or FFmpeg is installing for one, the UI requests a stop or
 cancel once; the recording is finalized/cancelled through the normal job state
 machine. Downloads remain enabled. Re-enable the switch before starting a new

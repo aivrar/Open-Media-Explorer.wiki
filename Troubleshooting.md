@@ -30,8 +30,8 @@ history.
 The default local port is `9124`. If it is occupied, the launcher tries its
 configured port and a bounded fallback range. To choose another persistent port:
 
-1. Open Settings â†’ Local server.
-2. Enter `1024`â€“`65535` and press **Save for next launch**.
+1. Open Settings → Local server.
+2. Enter `1024`–`65535` and press **Save for next launch**.
 3. Close/restart World Media.
 
 The current process does not jump ports while it is running. A blank WebView
@@ -132,9 +132,9 @@ fix it. A successful connection is not a guarantee of continuous uptime.
 
 - Turn Recorder on and install/repair FFmpeg from Settings.
 - Verify both `ffmpeg` and `ffprobe` are marked capable.
-- Wait through **Preparingâ€¦** for a slow HLS manifest; preparation is bounded
+- Wait through **Preparing…** for a slow HLS manifest; preparation is bounded
   and cancellable.
-- Use **Stop recording** and wait for **Finalizingâ€¦**. The file is not published
+- Use **Stop recording** and wait for **Finalizing…**. The file is not published
   until FFmpeg output is probed and validated.
 - If shutdown reports a retry, wait for finalization once, then press Shutdown
   again. A failed shutdown request should not be used as a reason to delete
