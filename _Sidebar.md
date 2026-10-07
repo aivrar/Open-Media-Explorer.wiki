@@ -1,11 +1,11 @@
 **Open Media Explorer**
 
 - [Home](Home)
-- [Installation and portable data](Installation-and-Portable-Data)
-- [Using the application](Using-the-Application)
-- [Sources and channels](Sources-and-Channels)
-- [Playback, EQ, downloads, and recording](Playback-EQ-Downloads-and-Recording)
-- [Data, cache, and portability](Data-Cache-and-Portability)
+- [Installation and Portable Data](Installation-and-Portable-Data)
+- [Using the Application](Using-the-Application)
+- [Sources and Channels](Sources-and-Channels)
+- [Playback EQ Downloads and Recording](Playback-EQ-Downloads-and-Recording)
+- [Data Cache and Portability](Data-Cache-and-Portability)
 - [Troubleshooting](Troubleshooting)
-- [Developer and release guide](Developer-and-Release-Guide)
-- [Architecture and runtime reference](Architecture-and-Runtime-Reference)
+- [Developer and Release Guide](Developer-and-Release-Guide)
+- [Architecture and Runtime Reference](Architecture-and-Runtime-Reference)
