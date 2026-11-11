@@ -1,1 +1,1 @@
-[Repository](https://github.com/aivrar/Open-Media-Explorer) · [Latest release](https://github.com/aivrar/Open-Media-Explorer/releases/latest) · Open Media Explorer 0.1.7
+[Repository](https://github.com/aivrar/Open-Media-Explorer) · [Latest release](https://github.com/aivrar/Open-Media-Explorer/releases/latest) · Open Media Explorer 0.1.8
