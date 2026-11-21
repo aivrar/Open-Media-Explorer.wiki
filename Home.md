@@ -1,7 +1,7 @@
 # Open Media Explorer — User Wiki
 
 This is the end-to-end guide for the Windows-native World Media application.
-It describes the shipped `0.1.12` behavior in this repository: how to
+It describes the shipped `0.1.13` behavior in this repository: how to
 install and run it, browse all ten public sources, play media, use the
 equalizer, watch the Visualizer, download finite files, record live streams,
 preserve portable data, and diagnose provider or runtime problems.
@@ -18,6 +18,38 @@ providers at run time and can change without an app update.
 | ![World Media Tuner](<images/tuner.PNG>) | ![World Media Discovery](<images/discovery.PNG>) |
 
 ![Ten-band equalizer with automatic presets](<images/eq.PNG>)
+
+## New in 0.1.13
+
+- **Now Playing:** a new tab between **Discovery** and **Visualizer** shows what
+  plays now, large: its picture over a blurred copy, its name and category, the
+  song a radio station announces (with a star and **Copy**), **Stream details**
+  and a large sound meter. See [Using the
+  application](Using-the-Application#now-playing).
+- Live radio and TV no longer show a seek bar or a length; the time shows how
+  long the station has played. The song on the player bar is larger, bolder and
+  brighter, and it and the station name grow with the window. See [Playback,
+  EQ, downloads, and
+  recording](Playback-EQ-Downloads-and-Recording#player-controls) and [Using
+  the application](Using-the-Application#window-layout).
+- A small red **!** marks a favorite or a My Playlists station that did not play
+  the last time you tried it, and goes when the station plays. See [Using the
+  application](Using-the-Application#did-not-play-last-time).
+- **Choose picture...** in a station's details, or dropping a picture file on
+  its card, gives a favorite or a My Playlists station a picture of your own.
+  See [Using the
+  application](Using-the-Application#station-images) and [Data, cache,
+  and portability](Data-Cache-and-Portability#station-images).
+- In **My order**, a card dropped anywhere on another card takes that card's
+  place. See [Using the
+  application](Using-the-Application#favorites-order).
+- **Settings > Appearance > Show the Visualizer behind the Tuner** (off by
+  default) draws light scenes faintly behind the Tuner while sound plays. See
+  [Visualizer](Visualizer#the-visualizer-behind-the-tuner).
+- The Visualizer has four more scenes (103 in all), the overlays **Ripples**,
+  **Fireflies** and **Orbits**, the **Lighten** and **Color** blends, an
+  **Extra glow** switch, overlays that drift with **Slow drift**, and a mood
+  line read from the sound's spectrum. See [Visualizer](Visualizer).
 
 ## New in 0.1.12
 
@@ -110,7 +142,7 @@ providers at run time and can change without an app update.
 | If you want to… | Read |
 |---|---|
 | Install the EXE or move it to another drive | [Installation and portable data](Installation-and-Portable-Data) |
-| Learn the six tabs, sidebar, filters, and settings | [Using the application](Using-the-Application) |
+| Learn the seven tabs, sidebar, filters, and settings | [Using the application](Using-the-Application) |
 | Use the Visualizer, keep it light on a weak computer, or read about its flashing notice | [Visualizer](Visualizer) |
 | Understand every source and its channel/catalog behavior | [Sources and channels](Sources-and-Channels) |
 | Play a stream, fix a broken stream, use EQ, download, or record | [Playback, EQ, downloads, and recording](Playback-EQ-Downloads-and-Recording) |
