@@ -1,7 +1,7 @@
 # Open Media Explorer — User Wiki
 
 This is the end-to-end guide for the Windows-native World Media application.
-It describes the shipped `0.1.14` behavior in this repository: how to
+It describes the shipped `0.1.15` behavior in this repository: how to
 install and run it, browse all ten public sources, play media, use the
 equalizer, watch the Visualizer, download finite files, record live streams,
 preserve portable data, and diagnose provider or runtime problems.
@@ -11,13 +11,34 @@ catalogs or stream files itself, and it does not have a fixed channel list.
 Stations, channels, episodes, and archive records are discovered from the
 providers at run time and can change without an app update.
 
-![World Media Library with its public sources](<images/all_sources.PNG>)
+![World Media Library with its public sources](<images/library.png>)
 
 | Tune live radio and TV | Discover something unexpected |
 |---|---|
-| ![World Media Tuner](<images/tuner.PNG>) | ![World Media Discovery](<images/discovery.PNG>) |
+| ![World Media Tuner](<images/tuner.png>) | ![World Media Discovery](<images/discovery.png>) |
 
-![Ten-band equalizer with automatic presets](<images/eq.PNG>)
+![Ten-band equalizer with presets](<images/equalizer.png>)
+
+![Visualizer - Black Hole with Lasers and Tron Hex Grid](<images/visualizer-black-hole.jpg>)
+
+## New in 0.1.15
+
+- Radio Browser stations load much faster: the Library asks for 300 at a time
+  where it asked for 30. Lists are sent compressed. See [Sources and
+  channels](Sources-and-Channels#provider-pacing-and-caching).
+- A server with several addresses, one of them dead or slow, no longer holds a
+  stream or a list up: the app tries the addresses together. See [Architecture
+  and runtime
+  reference](Architecture-and-Runtime-Reference#playback-and-relay-boundary).
+- After the connection drops, sources that failed are asked again by
+  themselves when it comes back, in the Library, the Tuner and the Grid. See
+  [Troubleshooting](Troubleshooting).
+- Owncast and the media.ccc.de live rooms are listed from the start, whichever
+  Library view is open.
+- Podcast episodes published as M4A, AAC, Ogg, Opus, FLAC, WAV, WebM, M4V and
+  MOV are listed and play. More media.ccc.de, Wikimedia Commons and Internet
+  Archive recordings play. See [Sources and
+  channels](Sources-and-Channels#which-file-of-an-item-plays).
 
 ## New in 0.1.14
 
@@ -207,17 +228,38 @@ providers at run time and can change without an app update.
 These are reference captures of the current UI. They are linked rather than
 copied so the wiki stays alongside the source screenshots:
 
-- [All Sources](<images/all_sources.PNG>)
-- [Favorites](<images/favorites.PNG>)
-- [Radio detail and playback](<images/radio.PNG>)
-- [Radio playing](<images/radio_playing.PNG>)
-- [Radio Browser source](<images/radio_browser.PNG>)
-- [TV detail and playback](<images/tv.PNG>)
-- [Grid](<images/grid.PNG>)
-- [Tuner](<images/tuner.PNG>)
-- [Discovery](<images/discovery.PNG>)
-- [Equalizer](<images/eq.PNG>)
-- [Large video player](<images/big_tv_player.PNG>)
+- [All Sources](<images/library.png>)
+- [Favorites with categories and a station's details](<images/favorites.png>)
+- [My Playlists and Add link](<images/my-playlists.png>)
+- [Video in the larger player](<images/video.png>)
+- [Tuner with the Visualizer behind it](<images/tuner.png>)
+- [Grid](<images/grid.png>)
+- [Discovery](<images/discovery.png>)
+- [Now Playing](<images/now-playing.png>)
+- [Equalizer](<images/equalizer.png>)
+- [Song log](<images/song-log.png>)
+- [Settings](<images/settings.png>)
+- [Visualizer settings panel: Effects](<images/visualizer-panel.png>)
+- [Visualizer settings panel: Overlays](<images/visualizer-overlays.png>)
+- [Visualizer: Black Hole](<images/visualizer-black-hole.jpg>)
+- [Visualizer: Synthwave Grid](<images/visualizer-synthwave.jpg>)
+- [Visualizer: Kleinian Group](<images/visualizer-kleinian.jpg>)
+- [Visualizer: Hyperbolic Tiling](<images/visualizer-hyperbolic.jpg>)
+- [Visualizer: Mandelbrot Deep with Stained Glass](<images/visualizer-stained-glass.jpg>)
+- [Visualizer: Flow Field with Oil Paint](<images/visualizer-flow-field.jpg>)
+- [Visualizer: Physarum](<images/visualizer-physarum.jpg>)
+- [Visualizer: Aurora](<images/visualizer-aurora.jpg>)
+- [Theme: Midnight · Blue](<images/theme-midnight.png>)
+- [Theme: Forest · Green](<images/theme-forest.png>)
+- [Theme: Ember · Orange](<images/theme-ember.png>)
+- [Theme: Amethyst · Violet](<images/theme-amethyst.png>)
+
+Short GIF demos:
+
+- [A short tour of the tabs](https://github.com/aivrar/Open-Media-Explorer/blob/main/screenshots/v0.1.14/demo-tour.gif)
+- [The Tuner dial](https://github.com/aivrar/Open-Media-Explorer/blob/main/screenshots/v0.1.14/demo-tuner.gif)
+- [Now Playing with the sound meter](https://github.com/aivrar/Open-Media-Explorer/blob/main/screenshots/v0.1.14/demo-now-playing.gif)
+- [The Visualizer](https://github.com/aivrar/Open-Media-Explorer/blob/main/screenshots/v0.1.14/demo-visualizer.gif)
 
 Screenshots show a point-in-time provider result. Counts, logos, stream
 availability, and status labels are live data and will not necessarily match a

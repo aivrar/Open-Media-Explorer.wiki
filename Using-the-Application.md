@@ -246,7 +246,8 @@ not limits on the continuously collected public catalog or mounted-card window.
 At startup the app fetches a page from every enabled source. It then asks ready
 sources for more pages in a fair rotation. The scroll sentinel asks for another
 page when the user nears the end of the mounted window. **Retry now** retries
-waiting sources without changing their cursor. **Check again** resets finite
+waiting sources without changing their cursor. A source that does not answer
+is tried again by itself every few minutes, and its page says so. **Check again** resets finite
 sources that completed the current catalog and starts another pass.
 
 The resident catalog is not evicted during an ordinary session. The renderer
