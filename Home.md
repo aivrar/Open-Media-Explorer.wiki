@@ -1,7 +1,7 @@
 # Open Media Explorer — User Wiki
 
 This is the end-to-end guide for the Windows-native World Media application.
-It covers version 0.1.19. Learn to install the app, browse ten public
+It covers version 0.1.20. Learn to install the app, browse ten public
 sources, play your own files, use the equalizer and Visualizer, download
 or record media, and keep your data when you update.
 
@@ -15,6 +15,19 @@ channels, episodes and archive records can change between visits.
 ![Ten-band equalizer with presets](<images/equalizer.png>)
 
 ![Visualizer - Black Hole with Lasers and Tron Hex Grid](<images/visualizer-black-hole.jpg>)
+
+## New in 0.1.20
+
+- **Tuner** follows what is playing and adds **Music**, **Videos** and
+  **Audiobooks** bands for your files. Each band includes its own stars.
+- **Computer** opens songs beside the tiles. Music and Video Folders show
+  pictures. Queues skip unreadable files and the cover stays between tracks.
+- **Library** can move several favorites together. The drop marker shows
+  where they will land, and a badge shows when a backup address is playing.
+- **Video** keeps its box in place with a loading note between videos.
+
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.1.20.md) ·
+[Using the application](Using-the-Application)
 
 ## New in 0.1.19
 
@@ -275,8 +288,8 @@ Thanks to TaxicabMessiah for the ideas and reports.
    server-port handoff, FFmpeg, downloads, and cache controls.
 7. Bring your own channels with **Library → My Playlists → Add link / Import playlist**.
    In Favorites, press All, Radio, TV, Audio, or Video, search your saved items,
-   sort them **My order** or **A-Z** (drag cards to reorder them in **My
-   order**), and group them in your own categories.
+   sort them **My order** or **A-Z**, and group them in your own categories.
+   In **My order**, select cards with Ctrl+click or Shift+click to move them together.
 8. Open **Settings → Storage** to back up your data with **Back up my data** or
    to open the folder for your own station pictures.
 
@@ -285,14 +298,14 @@ Thanks to TaxicabMessiah for the ideas and reports.
 - **Library** is the accumulating, searchable catalog. It keeps collected item
   identities in memory for the session; only the number of mounted DOM cards is
   limited for performance.
-- **Tuner** puts the live radio or TV dial beside a station list. Turn the
-  dial with the wheel or scroll the list to browse it. **Stations** and
-  **Tone knobs** show or hide the list and knobs. The TV picture sits above
-  the list, and **Visualizer:** sets the background strength.
+- **Tuner** follows what's playing. The dial tunes **Radio**, **TV**,
+  **Music**, **Videos** and **Audiobooks**, with **My favorites** on each
+  band. Playing video appears above the list on any band.
 - **Computer** browses music, films, shows and audiobooks in folders you add.
-  Search, star your files and pick up an audiobook where you stopped.
-- **Now Playing** shows what is playing. Turn on **Surprise me** for a random
-  pick from your enabled sources.
+  Open songs beside the music tiles, browse picture tiles in **Folders**,
+  star your files and pick up an audiobook where you stopped.
+- **Now Playing** shows what is playing. **Surprise me** picks from enabled
+  sources and works during Computer playback.
 - **Visualizer** shows pictures that move with the sound of whatever is
   playing. It loads when you open the tab or turn on the Tuner background
   during playback.
@@ -309,6 +322,13 @@ These screenshots show the main views and settings.
 - [Video in the larger player](<images/video.png>)
 - [Tuner with the radio dial, tone knobs and station list](<images/tuner.png>)
 - [Tuner with a TV channel playing above the station list](<images/tuner-tv.png>)
+- [Tuner on the Music band with the album stops](<images/tuner-music.png>)
+- [Tuner on the Videos band with the film and episode stops](<images/tuner-videos.png>)
+- [Computer Albums with the songs panel open](<images/computer-albums.png>)
+- [Computer Folders with picture tiles](<images/computer-folders.png>)
+- [Computer Videos showing Movies with posters](<images/computer-videos.png>)
+- [A film playing beside its details in Computer](<images/computer-film.png>)
+- [Computer Audiobooks with a book and its chapters](<images/computer-audiobooks.png>)
 - [Picture panel with Fit and Quality](<images/picture-panel.png>)
 - [Now Playing](<images/now-playing.png>)
 - [Equalizer](<images/equalizer.png>)
@@ -327,12 +347,14 @@ These screenshots show the main views and settings.
 - [Theme: Midnight · Blue](<images/theme-midnight.png>)
 - [Theme: Forest · Green](<images/theme-forest.png>)
 - [Theme: Ember · Orange](<images/theme-ember.png>)
+- [Theme: Amethyst · Violet](<images/theme-amethyst.png>)
 
 Short GIF demos:
 
 - [The Tuner dial moving beside the station list, with tone knobs below](<images/demo-tuner.gif>)
-- [Now Playing with the sound meter](https://github.com/aivrar/Open-Media-Explorer/blob/main/screenshots/v0.1.14/demo-now-playing.gif)
-- [The Visualizer](https://github.com/aivrar/Open-Media-Explorer/blob/main/screenshots/v0.1.14/demo-visualizer.gif)
+- [Now Playing with the sound meter](<images/demo-now-playing.gif>)
+- [The Visualizer in motion](<images/demo-visualizer.gif>)
+- [A short tour of the app](<images/demo-tour.gif>)
 
 Screenshots show a point-in-time provider result. Counts, logos, stream
 availability, and status labels are live data and will not necessarily match a

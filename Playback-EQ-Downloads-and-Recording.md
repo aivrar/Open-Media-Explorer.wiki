@@ -51,7 +51,8 @@ API. Local relay IDs are short-lived and are removed from persisted favorites.
   volume or mute with a video's own controls moves the number and the speaker
   icon too, and that volume is the one that is saved.
 - The player star changes the same favorite record as a card star.
-- The floating video keeps its play and pause, volume, fullscreen and menu
+- When you switch videos, the video box stays in place with a loading note.
+  The floating video keeps its play and pause, volume, fullscreen and menu
   controls for live TV. It hides the video timeline and time numbers, which
   showed only the station's short live window. On-demand video keeps the
   timeline, and a stream that turns out to be finite gets it back. The controls
