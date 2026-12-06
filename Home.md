@@ -1,7 +1,7 @@
 # Open Media Explorer — User Wiki
 
 This is the end-to-end guide for the Windows-native World Media application.
-It covers version 0.1.22. Learn to install the app, browse ten public sources,
+It covers version 0.2.17. Learn to install the app, browse ten public sources,
 play your own files, use the built-in Browser tab, shape playback with the
 ten-band equalizer and Visualizer, download or record media, and keep your data
 when you update.
@@ -9,34 +9,30 @@ when you update.
 Online sources supply their own catalogs and streams. Their stations, channels,
 episodes and archive records can change between visits.
 
+![Open Media Explorer v0.2.17 - Visualizer 3D Overlays, Now Playing, Tuner, and Library](<images/hero-showcase.png>)
+
 ![World Media Library with uniform filters and waveform player bar](<images/library.png>)
 
-![Browser tab with Pinned Shortcuts and Web Favorites Dashboard](<images/browser-home.png>)
+![A short tour of the seven tabs](<images/demo-tour.gif>)
 
-![World Media Tuner with the radio dial, station list, and live broadcast capsule](<images/tuner.png>)
+## New in 0.2.16 and 0.2.17
 
-![Bottom player bar with real audio waveform scrubber and LED sound meter](<images/player-waveform.png>)
+- **Visualizer Clip Scenes (VJ mode):** `Scenes | Clips | Mix | Blend` mixes
+  real video clips from public archives (and optionally your Computer library)
+  with the scenes, using 8 blend modes, 6 looks, 3 framings and `My Clips`.
+- **Visualizer 3D Overlays:** native WebGL with no external runtime
+  dependencies; 11 GPU looks, 17 tempo-driven motions (including multi-dancer
+  formations and fly-bys) and 6 audio-reactive morphs. Regular overlays gain
+  Cinematic Motion and a sub-bass thump.
+- **Faster, persistent caches:** Computer folder and album covers are cached on
+  disk (and still show while a drive is not connected), online artwork keeps
+  4,096 entries for 7 days, and local track waveforms survive restarts.
+- **Playback polish:** the Picture panel opens right beside the video, local
+  videos open behind the dark loading veil at 16:9, and Now Playing is
+  vertically centered beside the cover.
 
-## New in 0.1.22
-
-- **Built-in Browser tab & Web integration:** Isolated WebView2 web view
-  (`webview2_browser_data\`), **Web Favorites Dashboard** with Pinned Shortcuts
-  and **Scan page**, **Shield** ad/tracker blocker, Windows WASAPI Process
-  Loopback audio capture for **Visualizer** and LED sound meter, live 10-band
-  **EQ**, and full **Web** sync across **Library → Favorites**, **Tuner → Web**,
-  **Now Playing**, and the collapsible player bar.
-- **Waveform scrubber, Live capsule & Touchpad volume:** 32 px audio waveform
-  scrubber for local **Computer** files (real FFmpeg peaks) and remote
-  on-demand media, matching 32 px **LIVE** broadcast capsule for live radio and
-  TV, natural 2-finger touchpad volume scroll, and a cleaner top bar without
-  duplicate branding.
-- **Library, Computer & Settings:** Uniform **All / Radio / TV / Audio / Video**
-  and **Sort** filters on **All Sources**, instant embedded artwork refresh on
-  **Computer** rescan, Music Folders click/sidebar & view-memory fixes, and
-  disposable disk cache controls in **Settings → Storage**.
-
-[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.1.22.md) ·
-[Full release history (v0.1.22 – v0.1.2)](Release-History) ·
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.17.md) |
+[Full release history (v0.2.17 to v0.1.2)](Release-History) |
 [Using the application](Using-the-Application)
 
 ## Pages
@@ -54,10 +50,10 @@ episodes and archive records can change between visits.
   map, Browser profile, disposable cache policy, backups, and safe updates.
 - [Troubleshooting](Troubleshooting) — fixes for playback, catalog,
   Browser, Computer, and Visualizer issues.
-- [Visualizer](Visualizer) — 103 audio-reactive scenes, effects, overlays,
-  flash limiter, and processor budget.
-- [Release history](Release-History) — highlights for every release from
-  v0.1.22 back to v0.1.2.
+- [Visualizer](Visualizer) - 139 audio-reactive scenes, 59 effects,
+  55 overlays, Clip Scenes, 3D Overlays, flash limiter, and processor budget.
+- [Release history](Release-History) - highlights for every release from
+  v0.2.17 back to v0.1.2.
 - [Developer and release guide](Developer-and-Release-Guide) — repo
   layout, APIs, testing, packaging, and wiki publishing.
 - [Architecture and runtime reference](Architecture-and-Runtime-Reference) —
@@ -85,33 +81,64 @@ episodes and archive records can change between visits.
 - **About** explains the public sources, privacy model, licenses, and bundled
   runtime notices, and credits the code the Visualizer borrows.
 
-## Screenshots in this repository
+## Screenshots and animated demos
 
-These screenshots show the main views and settings:
+All 57 pictures for v0.2.17, grouped by screen.
+
+Hero and animated demos:
+
+- [Hero: Visualizer 3D Overlays, Now Playing, Tuner, and Library](<images/hero-showcase.png>)
+- [The Visualizer with 3D Overlays and overlays in motion](<images/demo-visualizer.gif>)
+- [3D Overlays: multi-dancer formations and fly-bys](<images/demo-3d-overlays.gif>)
+- [Clip Scenes in Blend mode](<images/demo-clip-blend.gif>)
+- [The Tuner dial moving beside the station list, with tone knobs below](<images/demo-tuner.gif>)
+- [Now Playing centered beside the cover, with the live sound meter](<images/demo-now-playing.gif>)
+- [A short tour of the seven tabs](<images/demo-tour.gif>)
+
+Core tabs and playback:
 
 - [All Sources with uniform filters and waveform player bar](<images/library.png>)
 - [Favorites with categories and a station's details](<images/favorites.png>)
 - [My Playlists and Add link](<images/my-playlists.png>)
-- [Browser tab — Pinned Shortcuts and Web Favorites Dashboard](<images/browser-home.png>)
-- [Tuner on the Web band with saved web stops](<images/tuner-web.png>)
+- [Song log](<images/song-log.png>)
 - [Bottom player bar with audio waveform scrubber](<images/player-waveform.png>)
+- [Equalizer](<images/equalizer.png>)
 - [Video in the larger player](<images/video.png>)
+- [Picture panel right beside the video, with Fit and Quality](<images/picture-panel.png>)
+- [Browser tab - Pinned Shortcuts and Web Favorites Dashboard](<images/browser-home.png>)
+- [Settings](<images/settings.png>)
+
+Tuner:
+
 - [Tuner with the radio dial, station list, and live capsule](<images/tuner.png>)
 - [Tuner with a TV channel playing above the station list](<images/tuner-tv.png>)
 - [Tuner on the Music band with the album stops](<images/tuner-music.png>)
 - [Tuner on the Videos band with the film and episode stops](<images/tuner-videos.png>)
+- [Tuner on the Web band with saved web stops](<images/tuner-web.png>)
+- [Tuner with the Visualizer behind it](<images/tuner-visualizer.png>)
+
+Computer:
+
 - [Computer Albums with the songs panel open](<images/computer-albums.png>)
 - [Computer Folders with picture tiles](<images/computer-folders.png>)
 - [Computer Videos showing Movies with posters](<images/computer-videos.png>)
 - [A film playing beside its details in Computer](<images/computer-film.png>)
 - [Computer Audiobooks with a book and its chapters](<images/computer-audiobooks.png>)
-- [Picture panel with Fit and Quality](<images/picture-panel.png>)
+
+Now Playing:
+
 - [Now Playing](<images/now-playing.png>)
-- [Equalizer](<images/equalizer.png>)
-- [Song log](<images/song-log.png>)
-- [Settings](<images/settings.png>)
+- [Now Playing with the large sound meter and its style picker](<images/now-playing-meter.png>)
+- [Now Playing Options popover](<images/now-playing-options.png>)
+
+Visualizer:
+
 - [Visualizer settings panel: Effects](<images/visualizer-panel.png>)
 - [Visualizer settings panel: Overlays](<images/visualizer-overlays.png>)
+- [Visualizer settings panel: Clip Scenes](<images/visualizer-clips.png>)
+- [Visualizer settings panel: 3D Overlays](<images/visualizer-3d-panel.png>)
+- [3D Overlays: multi-dancer formation](<images/visualizer-3d-formations.jpg>)
+- [3D Overlays: GPU looks](<images/visualizer-3d-looks.jpg>)
 - [Visualizer: Black Hole](<images/visualizer-black-hole.jpg>)
 - [Visualizer: Synthwave Grid](<images/visualizer-synthwave.jpg>)
 - [Visualizer: Kleinian Group](<images/visualizer-kleinian.jpg>)
@@ -120,17 +147,24 @@ These screenshots show the main views and settings:
 - [Visualizer: Flow Field with Oil Paint](<images/visualizer-flow-field.jpg>)
 - [Visualizer: Physarum](<images/visualizer-physarum.jpg>)
 - [Visualizer: Aurora](<images/visualizer-aurora.jpg>)
-- [Theme: Midnight · Blue](<images/theme-midnight.png>)
-- [Theme: Forest · Green](<images/theme-forest.png>)
-- [Theme: Ember · Orange](<images/theme-ember.png>)
-- [Theme: Amethyst · Violet](<images/theme-amethyst.png>)
 
-Short GIF demos:
+Themes:
 
-- [The Tuner dial moving beside the station list, with tone knobs below](<images/demo-tuner.gif>)
-- [Now Playing with the sound meter](<images/demo-now-playing.gif>)
-- [The Visualizer in motion](<images/demo-visualizer.gif>)
-- [A short tour of the app](<images/demo-tour.gif>)
+- [Theme: Midnight - Blue](<images/theme-midnight.png>)
+- [Theme: Forest - Green](<images/theme-forest.png>)
+- [Theme: Ember - Orange](<images/theme-ember.png>)
+- [Theme: Amethyst - Violet](<images/theme-amethyst.png>)
+- [Theme: Light](<images/theme-light.png>)
+
+Pictures on the other wiki pages:
+
+- [First launch and the portable layout](<images/wiki-install-first-launch.png>)
+- [The ten public source directories](<images/wiki-sources-directory.png>)
+- [Settings - Storage and caches](<images/wiki-storage-cache.png>)
+- [FFmpeg, Storage, and diagnostics status](<images/wiki-diagnostics-status.png>)
+- [About and Visualizer credits](<images/wiki-about-credits.png>)
+- [Runtime architecture and the Visualizer layers](<images/wiki-runtime-architecture.png>)
+- [v0.2.17 release collage](<images/wiki-release-v0217-collage.png>)
 
 Screenshots show a point-in-time provider result. Counts, logos, stream
 availability, and status labels are live data and will not necessarily match a

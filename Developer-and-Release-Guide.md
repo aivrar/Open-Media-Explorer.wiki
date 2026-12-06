@@ -110,7 +110,7 @@ Outputs are normally:
 ```text
 dist\WorldMediaWindows.exe
 dist\WorldMediaWindows\WorldMediaWindows.exe
-dist\WorldMediaWindows-0.1.22-portable.zip
+dist\WorldMediaWindows-0.2.17-portable.zip
 ```
 
 `--skip-frontend` assumes `frontend/` was already produced by `npm run build`.
@@ -145,8 +145,8 @@ EXE is tried; a test copy with its own data folder runs beside it.
 Do not use `git clean`, recursive deletion, or a profile reset against a user
 data directory without an explicit backup and approval.
 
-For the v0.1.22 checks and artifact hashes, see the
-[release record](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_RECORD_0.1.22.md). The optional
+For the v0.2.8 checks and artifact hashes, see the
+[release record](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_RECORD_0.2.8.md). The optional
 `tests_python/playlist_release_browser_smoke.py` uses Playwright and installed
 Edge to test the packaged app with disposable state. To prepare the GitHub wiki
 from these docs, run `python scripts/prepare_wiki.py <wiki-checkout>` and review
@@ -179,9 +179,12 @@ that records each file's source and SHA-256. Do not edit those files by hand.
 upstream, then run the script again (it only takes committed upstream files
 unless told otherwise), repeat the flash checks above, and update `CREDITS.md`
 and `public/THIRD_PARTY_NOTICES.txt` when the borrowed pieces change. The About
-page's **Visualizer credits** are built from the manifest, so they follow it. A
+page's **Visualizer credits** are built from the manifest, so they follow it
+(see the picture below). A
 scene that fails the flash check is listed in `HELD_SCENES` in
 `src/visualizer/scenes.js`, and is not offered until it passes.
+
+![About page with the Visualizer credits and borrowed shader code](<images/wiki-about-credits.png>)
 
 ## Adding or changing a source
 

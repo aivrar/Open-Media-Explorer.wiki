@@ -409,6 +409,8 @@ Favorites retain stable item identity and favorite-scoped EQ. Short-lived local
 artwork and media relay URLs are deliberately removed before persistence and
 resolved again on a later launch.
 
+![Favorites with categories and a station's details](<images/favorites.png>)
+
 ### Favorites order
 
 In **Favorites**, the **Sort** buttons choose how the list is shown.
@@ -589,6 +591,8 @@ from 0 to 100 during music, TV and video playback. The default strength is
 switch also turns it off and keeps the level for next time. Accept the
 flashing notice in the Visualizer tab first.
 
+![Tuner with the Visualizer drawn behind it](<images/tuner-visualizer.png>)
+
 Stations appear as each live source answers. A source that does not
 answer within 20 seconds is marked unavailable. If no stations load,
 read the message in the list and press **Radio** or **TV** to try again.
@@ -620,11 +624,24 @@ Music and Video **Folders** show picture tiles. They pick the folder's own
 picture, a track's cover or a subfolder's picture, in that order. Rescan
 folders scanned earlier to fill in the pictures.
 
+Folder and album covers are cached on disk, so they show at once on repeat
+visits. A drive or share that is not connected keeps showing its cached
+pictures, while its files cannot be played until it is back.
+
 ![Computer Albums with the songs panel open](<images/computer-albums.png>)
+
+**Search** in Music works the same in **Folders**, **Albums**, **Artists** and
+**Genres**: one fast search across all four. Folder results show their parent
+path so folders with the same name can be told apart. When the words you typed
+also match in another view, **Also in:** pills name those views with their
+counts; click one to jump there with your search kept.
 
 ![Computer Folders with picture tiles](<images/computer-folders.png>)
 
 ![Computer Videos showing Movies with posters](<images/computer-videos.png>)
+
+A local video opens straight away at 16:9 behind the same dark loading veil as
+live TV, and the veil lifts when the picture is ready.
 
 ![A film playing beside its details in Computer](<images/computer-film.png>)
 
@@ -683,10 +700,35 @@ offers the Library and the Tuner. Turn on **Surprise me** to play a random
 pick from your enabled sources, even while a file from Computer plays. The
 button appears when a catalog source is switched on.
 
+![Now Playing with the cover, song title and stream details](<images/now-playing.png>)
+
+The information beside the cover is centered top to bottom, whether one, two
+or all three of its parts are shown. In a short window the Wikipedia box gets
+smaller first.
+
+The large sound meter has 16 styles, such as Classic LED, Analog VU needle,
+Stereo Rails, Arc Gauge, Dot Matrix and Waterfall. The **Customize sound
+visualizer** button by the large meter opens **Customize meter**, where you
+choose its **Style**, **Colors**, **Bands** and **Peak hold** and see each
+change at once. Clicking the small meter in the player bar steps through the
+styles.
+
+![Now Playing with the large sound meter and its style picker](<images/now-playing-meter.png>)
+
+The **Now Playing options** button at the top right opens one popover with **Background**
+(**Off**, **Cover**, **Visualizer** or **Cover + Visualizer**), **Cover
+strength**, **Cover blur**, **Visualizer strength**, and switches to show or
+hide **File / stream details** and **About (Wikipedia)**.
+
+![Now Playing Options popover](<images/now-playing-options.png>)
+
+![Now Playing centered beside the cover, with the live sound meter](<images/demo-now-playing.gif>)
+
 ## Visualizer
 
 The Visualizer shows pictures that move with the sound of whatever is playing:
-103 scenes, post effects, overlays, a shuffle, and favorites of its own. It
+139 scenes, 59 post effects, 55 overlays, Clip Scenes (video clips mixed or
+blended with the scenes), 3D Overlays, a shuffle, and favorites of its own. It
 shows moving, flashing pictures, so a notice about photosensitivity comes first.
 It loads only when you open the tab and costs nothing while the tab is closed,
 unless you turned on the setting that shows it behind the Tuner.
@@ -740,10 +782,16 @@ The counts on About are descriptive; live counts belong to Library.
 Open Settings with the gear. Changes that say “immediately” apply without a
 restart; the local server port is explicitly marked **for next launch**.
 
+![Settings](<images/settings.png>)
+
 ### Appearance
 
-- **Theme:** System, Dark · Teal, Light, Midnight · Blue, Forest · Green,
-  Ember · Orange, or Amethyst · Violet.
+- **Theme:** System, Dark - Teal, Light, Midnight - Blue, Forest - Green,
+  Ember - Orange, Amethyst - Violet, Synthwave - Cyan & Magenta, Sunset -
+  Coral & Gold, Nordic - Emerald & Frost, or Studio - Amber & Teal.
+
+  ![The Light theme](<images/theme-light.png>)
+
 - **Default mode on launch** offers **Library**, **Tuner** or **Computer**.
   Library opens if your saved start tab was removed.
 - **Tabs shown** hides individual tabs. Library is always visible. If you hide
@@ -1100,6 +1148,9 @@ started and the station. A song is added once, even if you pause or the
 station reconnects; another station playing the same song gets its own line.
 The list keeps the newest 500 songs. **Copy** puts a song's title on the
 clipboard, for example to look it up, and **Remove** takes it off the list.
+
+![Song log with starred songs](<images/song-log.png>)
+
 **Save to file** writes the list as a spreadsheet file
 (`WorldMedia-song-log-20261115-093005.csv`, with the columns Date, Time, Song
 and Station) into the downloads folder; **Open folder** then shows it.

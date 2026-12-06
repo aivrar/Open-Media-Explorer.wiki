@@ -4,6 +4,271 @@ Version-by-version highlights for **Open Media Explorer** (`World Media`). For
 full file-level details see [CHANGELOG.md](https://github.com/aivrar/Open-Media-Explorer/blob/main/CHANGELOG.md), and for
 binaries and checksums see [GitHub Releases](https://github.com/aivrar/Open-Media-Explorer/releases).
 
+## v0.2.17 (2026-12-06)
+
+**Computer artwork** (direct `poster.jpg`/`folder.jpg`/`cover.jpg` sidecars and embedded audio covers)
+is now cached on disk, so repeat visits load instantly and disconnected drives keep showing their
+cached thumbnails while playback stays blocked. The **online artwork cache** grew to 4,096 entries
+with 7-day freshness, local track **waveforms** are cached across restarts, and the **Picture** panel
+now opens right beside the video on wide and ultrawide monitors. Screenshots, animated demos and
+Wiki pages were refreshed. All caches honor **Settings -> Storage -> Save caches**.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.17.md)
+
+![v0.2.17 and v0.2.16 highlights: 3D Overlays, Clip Scenes, cached Computer covers, and the Picture panel beside the video](<images/wiki-release-v0217-collage.png>)
+
+## v0.2.16 (2026-12-05)
+
+**Visualizer Clip Scenes (VJ mode):** mix or blend real video clips from Internet Archive, NASA,
+Wikimedia Commons, PeerTube and optionally your Computer library with Visualizer scenes, with 8 layer
+blend modes, 6 stylized looks, 3 framings and a `My Clips` list. **Visualizer 3D overlays:** native
+WebGL, no external dependencies, with 6 built-in forms (including `Live Album Art 3D`), `.glb`/`.stl`
+search and local loading, 11 GPU shader looks, 17 tempo-driven motions and 6 audio-reactive morphs.
+**Regular overlays** gain cinematic `Motion` modes and a sub-bass thump. **Local videos** open behind
+the breathing-globe loading veil at 16:9, **Now Playing** is vertically centered beside the cover, and
+a full audit brought stability fixes.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.16.md)
+
+## v0.2.15 (2026-12-05)
+
+**Flash-free IPTV transitions:** remote/live video starts and mid-playback HLS/DASH recoveries confirm
+steady advancing video frames before lifting the switching veil, and reveal is blocked while `hls.js`
+recovery is in flight; local videos, user-paused starts and backup-failover-confirmed streams still lift
+immediately. **Computer Folders search fixed:** Folders, Albums, Artists and Genres share one fast cached
+search (parent-path labels on folder results), with clickable **Also in:** pills to jump to matches in
+other views while keeping your query.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.15.md)
+
+## v0.2.14
+
+**Cleaner IPTV switches:** the switching veil stays closed through paused HLS startup buffering and the
+failover confirmation window, lifting only on real playback; media re-attach and DASH retries fade into
+the veil (`Recovering...`) instead of flashing black. **Now Playing:** `.np-info` is bounded to the
+viewport so Wikipedia scrolls inside its box with no outer scrollbar, and the **Surprise me** bar shows
+only its switch while off. **Commercial button:** a distinctive retro TV icon, gently visible on live TV
+without hovering, with a filled accent badge when active (forced-colors aware).
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.14.md)
+
+## v0.2.13
+
+**Tuner zero autoplay:** changing bands, country, media source or refreshing lists never starts or
+hijacks playback (`tuneAfterLoad` and `tuneChosenList` removed); playback starts only from explicit
+actions, and pending dial turns survive list refreshes. **IPTV and live stream loading cues:** a
+breathing-logo video veil with a `Loading <channel>...` caption (after 250 ms, and opening the dock
+immediately on the first IPTV tune), plus a spinning ring and `Loading...` prefix in the bottom player
+bar, with `prefers-reduced-motion` support.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.13.md)
+
+## v0.2.12
+
+**Visualizer Overlays and Effects** overhaul: 8 new GPU shader overlays (Rose Window, Guilloche, Neon
+Wire, Phyllotaxis, Poincare Lace, Prism Veil, Liquid Ribbons, Moire Lens), 2 new flash-safe post-FX
+(Chroma Ghost, Tempo Ripple), Normal / Wild shuffle for both, standalone favorites, tempo-coupled FX
+clock and safe parameter creep. The **Computer tab** gets a stride-snapped docked right rail with
+anchored bottom video. IPTV gets smooth channel transitions, dock fullscreen and a **Commercial**
+button. Also: one shared mousewheel direction for all rotary knobs (Tuner tone knobs and Equalizer knobs match the big Tuner dial), Picture popover, Equalizer Bypass, Audiobook Shuffle leaks,
+Now Playing fade, and Media Pack export URL filtering with withheld-reason counts.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.12.md)
+
+## v0.2.11
+
+**Visualizer Trip Machine** overhaul: Menger Citadel speeding-blur fix, deeper curated fractal dives
+with per-cycle rotation and palette travel, tempo-locked parameter creep, luminance-neutral color
+dance, gentle view sway, and upgraded DIFS Tunnel, Buddhabrot Lab and built-in `own/` fractals.
+Media Pack export no longer withholds public IPTV, radio and CDN URLs falsely, counts local-file
+favorites left out, and keeps PNG transparency when compacting images. Also: Audiobook Maps & Art
+Fit zoom, Audiobook Notes resize-handle dismissal, and unique names for duplicate custom EQ presets.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.11.md)
+
+## v0.2.10
+
+Media Pack export update: public radio, IPTV and FAST-TV stream addresses are kept instead of
+being falsely withheld (Pluto, Samsung, DistroTV and other channel-ID URLs and their logos), while
+credentials, tokens, Xtream subscriber paths and private hosts stay blocked. Images are budgeted
+and compacted to fit the 32 MiB pack cap on a low-CPU, deduplicated path, and the export summary
+shows included counts. Also: Computer folder row button order and focus restore, and Visualizer
+silence tempo easing.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.10.md)
+
+## v0.2.9
+
+Major **Visualizer Beat Reactor & Musical Choreography** overhaul, **Audiobook Companion Maps &
+Art Reader**, **Audiobook Notes**, custom non-destructive **Folder Display Names**, auto-skipped
+single empty root folders, and an **Issue #6** fix pass (fast keyframe MKV thumbnails, Movies
+side-panel scroll, embedded `.m4b` covers, uncropped Now Playing posters, Tuner `Titles: File name`,
+and public IPTV Media Pack export fixes).
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.9.md)
+
+## v0.2.8
+
+Major **Audiobooks**, **Computer**, **Videos**, **Now Playing**, and **Favorites**
+update addressing Discussion #8 and Issue #6: added the **`AUDIOBOOK`** badge and
+full uncropped book covers on Now Playing, embedded `.m4b` cover art priority over
+loose folder images (while keeping exact-stem sidecars), Book page and Now Playing
+**Resume** + manual timestamp **Bookmarks** (with Undo and profile backup),
+**Books / Authors / Genres / Folders** views and book sorting, standalone `.m4b`
+series/author folder grouping fix, waveform **chapter markers**, **bookmark dots**,
+and magnetic **snap-to-chapter** (hold Shift to scrub freely), floating
+**`Folders (N)`** popover on Computer, **`Titles: Metadata` / `Titles: File name`**
+video title toggle, Issue #6 scroll/thumbnail/details preservation for large Movies
+grids, and Favorites card `New category...` popover placement & spacing polish.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.8.md) -
+[Verification record](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_RECORD_0.2.8.md)
+
+## v0.2.7
+
+Major polish pass across **Computer**, **Now Playing**, **Tuner**, and **IPTV
+HLS playback**: upgraded the Computer floating drawer into a **full-height
+floating side sheet** (15–20+ songs visible, zero grid reflow/redraw, smart
+opposite-side docking, beside floating video, `240ms` video dock fade-out),
+added **scoped folder/subfolder rescan**, **auto-rescan on deleted local
+files**, an in-panel **Rescan** button, **Shuffle all**, and a live player-bar
+**Shuffle** toggle/indicator + Now Playing badge; redesigned **Now Playing**
+with **Surprise Me** on the bottom, an out-of-the-way top-right **`⋯` options
+popover** unifying Cover / Visualizer / Cover + Visualizer / Off backdrops,
+lush cover visibility over an 84% text plate, Show/Hide **File / stream
+details** and **About (Wikipedia)** toggles, and the shared live **Visualizer**
+backdrop; overhauled **Tuner** into a clean single-row hi-fi receiver (`⋯` View
+popover, segmented pill bands, inset receiver strip with Shuffle/Next/Open,
+borderless preset bank, station-first dial readout); and fixed **Issue #6**'s
+half-open IPTV HLS `Loading...` stall with bounded auto-resume.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.7.md) ·
+[Verification record](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_RECORD_0.2.7.md)
+
+## v0.2.6
+
+Two quick precision & layout fixes from Issue #6 and Discussion #8: eliminated
+the **waveform seekbar** ~5 s click dead-zone near the playhead with exact
+pointer-capture scrubbing (zero double-seek on mouse or touch, guaranteed
+release on capture loss, and preserved keyboard arrow focus), and moved the
+floating **Computer** panel's **Back** and **Close** buttons down into the
+right side of the hero row alongside **Play folder / Shuffle** (reclaiming
+~44 px of vertical space for songs, with clean narrow-window wrapping and
+preserved Back-button focus during live library refreshes).
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.6.md) ·
+[Verification record](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_RECORD_0.2.6.md)
+
+## v0.2.5
+
+Five community workflow & polish upgrades from Discussion #8: hardened
+**Export Media Pack** (pre-filled pack name, inline red validation, dialog stays
+open during export and on errors, exact portable `downloads\` path with
+highlighted **Open folder** button, `2,000`-member cap, per-image budget and
+unreadable-image skipping), converted the **Computer** tab music drawer into a
+**floating low horizontal overlay panel** that never reflows grid columns or
+re-renders folder artwork and persists across tab switches to Now Playing and
+back, added **playlist badges and optional manual notes** beside backup stream
+addresses, added **real-time stream failover status** across the player bar,
+Library detail panel, and active card, and stabilized the **Subtitles** button
+slot during IPTV channel switches.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.5.md) ·
+[Verification record](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_RECORD_0.2.5.md)
+
+## v0.2.4
+
+**Infinite Flow & Sacred Filigree Visualizer Expansion Pack (+24 new visuals)**
+plus **2 community playlist fixes** and the new `packs/` community contributor
+hub: added **12 new original lazy-loaded scenes** (48 palettes across
+raymarched carved temples, liquid-chrome canyons, circle-inversion maelstroms,
+and unbroken multi-scale curl currents — `Filigree Cathedral`, `Mercury Canyon`,
+`Spiral Sanctum`, `Obsidian Cloister`, `Luminous Aqueduct`, `Celestial Vault`,
+`Inversion Maelstrom`, `Filigree Vortex`, `Silk Eddies`, `Arabesque Infinity`,
+`Mobius Scrollwork`, and `Chrono Tapestry`), **6 new Infinite-Flow Post-FX**,
+and **6 new Sacred-Filigree Overlays** (bringing Visualizer totals to **139
+scenes, 57 Post-FX, and 47 overlays**, GPU-verified in WebGL1 & WebGL2 across
+`16:9`, `2.4:1`, and `32:9` with contiguous-frame spatial luminance reversal
+checks). Fixed M3U/M3U8 exports so `#WORLDMEDIA-BACKUP:` and optional tags
+precede `#EXTINF:-1` (keeping `#EXTINF` and stream URLs strictly adjacent for
+third-party players while keeping backwards-compatible imports), and unified
+custom short playlist names across **Tuner**, the player bar, and **Now
+Playing**.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.4.md) ·
+[Verification record](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_RECORD_0.2.4.md)
+
+## v0.2.3
+
+Added additive **Export & Import Media Packs** in **Settings → Data** so users
+and community contributors can share curated playlists, favorites, categories,
+custom names, and station artwork (`PNG`, `JPEG`, `WebP`, `GIF`) as clean `.zip`
+packs (`pack.json`, `playlists/*.m3u8`, `images/*`) with automatic credential
+and private-address scrubbing and non-destructive additive merging on import.
+Also fixed **4 community-reported UI issues**: eliminated windowed **Tuner**
+dial/chip jitter and transient overlap when toggling the 3 tone knobs, fixed the
+dark right-edge strip behind the floating `.video-dock` by capping width from
+intrinsic aspect ratio, upgraded waveform seekbar arrow keys to **5-second**
+steps (`Shift` = **1-second**) with exact fractional precision, and switched the
+disabled **Stopping...** recording button from `not-allowed` to `default`
+cursor.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.3.md) ·
+[Verification record](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_RECORD_0.2.3.md)
+
+## v0.2.2
+
+Massive **+48 Visualizer Expansion Pack** and **6 community UX upgrades**:
+added **24 new original lazy-loaded scenes** (96 curated palettes across deep
+fractals, hypnotic optical voyages, and cosmic bioluminescence — all built in
+linear light and GPU-verified on WebGL1 & WebGL2), **12 new native Post-FX**
+(`Beat Hue Wave`, `Prism Split`, `Kaleido Spin`, `Hyperbolic Warp`, `Oil Slick`,
+`Spiral Echo`, `Crystal Facets`, `Liquid Glass`, `Neon Contour`, `Fractal
+Mirror`, `Starburst Glint`, `Velvet Duotone`), and **12 new native overlays**
+(bringing Visualizer totals to **127 scenes, 51 Post-FX, and 41 overlays**).
+Added **Loudness / Night Mode** dynamic-range leveling across IPTV, Radio, and
+local audio with a permanent quick-toggle icon next to Mute and optional
+overnight schedule in **Settings**, custom short display names & card source
+badges for imported **My Playlists** (with prompt on import, Rename anytime,
+and duplicate/reserved-name collision checks), first-pass **EQ** station
+filters, smooth continuous center-detent **EQ** Q & Preamp knobs, a centered
+horizontal `•••` visualizer toggle in **Now Playing**, and a default cursor
+while saving recordings.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.2.md) ·
+[Verification record](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_RECORD_0.2.2.md)
+
+## v0.2.1
+
+Musical-responsiveness upgrade for the **Visualizer**, **Studio Equalizer**
+overhaul, **16-style LED sound meter**, four new multi-tone dark themes, and
+community-requested UI polish: enabled Visualizer tone tracking, gentle
+tempo-scaled animation speed (`0.78×–1.25×` inside flash-safety limits),
+>150 BPM slow-drift ceiling fix, `locked` vs `organic` rhythm differentiation
+for fast techno vs fast rock, mood-weighted overlays, excitement-scaled FX
+within user budgets, faster `calm ↔ energetic` transitions, and ±6% live-rock
+tempo tolerance; redesigned the 10-band **Equalizer** with dual-axis tactile
+rotary knobs and Advanced auto-scroll; added **16 distinct LED meter styles**
+with click-to-cycle on the bottom player bar and a toggleable **Now Playing**
+meter stylizer; added **Synthwave**, **Sunset**, **Nordic**, and **Studio**
+themes; fixed Tuner per-dial hover glow, Library/Favorites `Lists` toggle,
+zero-shift Now Playing `MUTED` badge, icon-only Shutdown button, and About
+update reminder.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.1.md) ·
+[Verification record](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_RECORD_0.2.1.md)
+
+## v0.2.0
+
+Major architecture, startup-speed, packaging, and UI polish milestone: modularized
+monolithic playback and backend files (`src/lib/player.js` split into focused
+single-owner controllers, `worldmedia_server.py` split into 4 domain route
+modules, and all 7 Browser WebView2 scripts extracted from `worldmedia_browser.py`
+into standalone testable `.js` files); cut the initial frontend JS bundle in half
+with on-demand lazy loading for **Tuner**, **Computer**, **Browser**, **Now Playing**,
+**About**, **Settings**, and **Song Log**; eliminated 4 redundant Windows SSL
+certificate-store loads at startup and trimmed 20 unused PyInstaller packages from
+the single-file EXE; polished **Browser Home**, **Settings**, and empty states
+across all six themes; and added a reproducible GitHub Actions Windows release &
+optional Authenticode signing workflow.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.0.md) ·
+[Verification record](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_RECORD_0.2.0.md)
+
+## v0.1.23
+
+Two-way **Browser** volume and mute sync with the bottom player bar, dynamic
+capture button hiding when unavailable, top **All Sources** search results
+count with unclipped status bar, **Favorites** removal **Undo** toast
+(preserving order, categories, custom names, custom stream edits, and station
+EQ), tile-anchored **Computer** Music Folders and Movies scroll restore across
+tabs, safer **IPTV** channel fallback matching, and a full 4-way security,
+concurrency, and stability hardening sweep across the backend and frontend.
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.1.23.md) ·
+[Verification record](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_RECORD_0.1.23.md)
+
 ## v0.1.22
 
 Built-in **Browser** tab with isolated WebView2 profile, Web Favorites Dashboard,
