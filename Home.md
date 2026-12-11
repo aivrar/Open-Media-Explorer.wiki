@@ -1,7 +1,7 @@
 # Open Media Explorer — User Wiki
 
 This is the end-to-end guide for the Windows-native World Media application.
-It covers version 0.2.49. Learn to install the app, browse ten public sources,
+It covers version 0.2.50. Learn to install the app, browse ten public sources,
 play your own files, use the built-in Browser tab, shape playback with the
 ten-band equalizer and Visualizer, download or record media, and keep your data
 when you update.
@@ -15,7 +15,12 @@ episodes and archive records can change between visits.
 
 ![A short tour of the seven tabs](<images/demo-tour.gif>)
 
-## New in 0.2.16 to 0.2.49
+## New in 0.2.16 to 0.2.50
+
+- **Immediate Multi-Select Highlight (Issue #10) (v0.2.50):**
+  Ctrl/Shift-selected rows in Songs, Favorites, Playlists, Videos,
+  Audiobooks, and Folder trees show their full selection highlight while
+  the pointer is still on the row.
 
 - **Folder Tree Indentation (Discussion #9) (v0.2.49):**
   Expanded subfolder tracks and nested child subfolders shift inward by a
@@ -555,8 +560,8 @@ episodes and archive records can change between visits.
   videos open behind the dark loading veil at 16:9, and Now Playing is
   vertically centered beside the cover.
 
-[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.49.md) |
-[Full release history (v0.2.49 to v0.1.2)](Release-History) |
+[Release notes](https://github.com/aivrar/Open-Media-Explorer/blob/main/docs/RELEASE_NOTES_0.2.50.md) |
+[Full release history (v0.2.50 to v0.1.2)](Release-History) |
 [Using the application](Using-the-Application)
 
 ## Pages
@@ -577,7 +582,7 @@ episodes and archive records can change between visits.
 - [Visualizer](Visualizer) - 139 audio-reactive scenes, 59 effects,
   55 overlays, Clip Scenes, 3D Overlays, flash limiter, and processor budget.
 - [Release history](Release-History) - highlights for every release from
-  v0.2.49 back to v0.1.2.
+  v0.2.50 back to v0.1.2.
 - [Developer and release guide](Developer-and-Release-Guide) — repo
   layout, APIs, testing, packaging, and wiki publishing.
 - [Architecture and runtime reference](Architecture-and-Runtime-Reference) —
